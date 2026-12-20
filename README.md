@@ -1,6 +1,6 @@
 # ESOF401 — From Code to Production: Deploy & Observe
 
-**Student / Team IDs:** 20232022964 & 20222022814
+**Student / Team IDs:** 20232022964
 **Course:** ESOF401 Software Deployment and Maintenance (2026-27)
 
 An end-to-end containerized Python FastAPI service packaged with Docker Compose, automatically tested and built with GitHub Actions CI, monitored with Prometheus & Grafana, and instrumented with structured JSON logging collected by Promtail & Grafana Loki.

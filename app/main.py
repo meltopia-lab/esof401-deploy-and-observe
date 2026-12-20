@@ -13,7 +13,7 @@ class JsonFormatter(logging.Formatter):
             "level": record.levelname,
             "message": record.getMessage(),
             "service": "esof401-app",
-            "team_ids": "20232022964 & 20222022814",
+            "team_ids": "20232022964",
         }
         return json.dumps(log_record)
 
